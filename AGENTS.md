@@ -73,7 +73,7 @@ Pi and Hermes are dependencies we do not modify.
 
 - Milestones from the README roadmap, one at a time, in order. Do not open the next one before the current one
   passes its checks.
-- Research notes and implementation plans live in the vault (`projects/hexpi/`), never in this repository.
+- Research notes and implementation plans live in the project's AFFiNE folder, never in this repository.
 - Commit messages are the changelog: `<type>(<scope>): <subject>` per Conventional Commits (`docs/releases.md`).
   A commit that does not follow it never reaches `CHANGELOG.md`, and the release PR is generated from them.
 - Version, changelog and tag are produced by `release-please` from those commits — never bump a version or edit
